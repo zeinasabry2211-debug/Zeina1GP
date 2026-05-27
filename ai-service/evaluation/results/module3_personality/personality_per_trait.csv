@@ -1,0 +1,16 @@
+model,trait,pearson
+Zeina MLP (graphology),Variation,0.9689468145370483
+Zeina MLP (graphology),Structure,0.980850100517273
+Zeina MLP (graphology),Energy,0.9936352372169495
+Zeina MLP (graphology),Harmony,0.9916744828224182
+Zeina MLP (graphology),Tension,0.9848752021789551
+Uncalibrated formula,Variation,
+Uncalibrated formula,Structure,
+Uncalibrated formula,Energy,0.9617917537689209
+Uncalibrated formula,Harmony,
+Uncalibrated formula,Tension,
+Linear regression,Variation,0.8460399508476257
+Linear regression,Structure,0.9578093886375427
+Linear regression,Energy,0.9909912943840027
+Linear regression,Harmony,0.9854854345321655
+Linear regression,Tension,0.949916422367096

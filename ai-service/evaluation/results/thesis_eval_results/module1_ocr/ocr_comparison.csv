@@ -1,0 +1,4 @@
+model,cer_mean,cer_std,wer_mean,wer_std,exact_match_rate,n
+Finetuned TrOCR + YOLO (Zeina),1.0,0.0,1.0,0.0,0.0,100
+Zero-shot TrOCR + YOLO,1.0,0.0,1.0,0.0,0.0,100
+Zero-shot TrOCR (projection only),0.05085428716166703,0.08283641604094437,0.1250842233102295,0.13921793210478953,0.4,100

@@ -1,0 +1,47 @@
+[
+  {
+    "pearson": 0.956982807752566,
+    "spearman": 0.9568768007628605,
+    "mae": 0.065674775498097,
+    "rmse": 0.07511136984964771,
+    "r2": 0.9146680973928429,
+    "n": 2000,
+    "model": "Zeina MLP (graphology)",
+    "mean_trait_pearson": 0.9839963674545288,
+    "pearson_Variation": 0.9689468145370483,
+    "pearson_Structure": 0.980850100517273,
+    "pearson_Energy": 0.9936352372169495,
+    "pearson_Harmony": 0.9916744828224182,
+    "pearson_Tension": 0.9848752021789551
+  },
+  {
+    "pearson": -0.1569904951233456,
+    "spearman": -0.1224801755075948,
+    "mae": 0.49172700150834137,
+    "rmse": 0.5554597970394209,
+    "r2": -3.666651034846682,
+    "n": 2000,
+    "model": "Uncalibrated formula",
+    "mean_trait_pearson": NaN,
+    "pearson_Variation": NaN,
+    "pearson_Structure": NaN,
+    "pearson_Energy": 0.9617917537689209,
+    "pearson_Harmony": NaN,
+    "pearson_Tension": NaN
+  },
+  {
+    "pearson": 0.9516743161071533,
+    "spearman": 0.963478008197726,
+    "mae": 0.047373444559161725,
+    "rmse": 0.07925479186253984,
+    "r2": 0.9049939803240518,
+    "n": 2000,
+    "model": "Linear regression",
+    "mean_trait_pearson": 0.9460484981536865,
+    "pearson_Variation": 0.8460399508476257,
+    "pearson_Structure": 0.9578093886375427,
+    "pearson_Energy": 0.9909912943840027,
+    "pearson_Harmony": 0.9854854345321655,
+    "pearson_Tension": 0.949916422367096
+  }
+]

@@ -1,0 +1,48 @@
+# Dependencies
+node_modules/
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+.eggs/
+
+# ML checkpoints (download via setup-ai / sync_zeina_models; too large for GitHub)
+ai-service/models/
+*.safetensors
+*.pt
+*.pth
+*.onnx
+*.bin
+
+# Environment and secrets
+.env
+.env.local
+.env.*.local
+
+# Build output
+dist/
+dist-ssr/
+build/
+
+# Logs and OS
+*.log
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Runtime uploads (keep folder only)
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Colab / local experiment copies
+**/project copy/
+zeina-gp/

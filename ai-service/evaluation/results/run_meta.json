@@ -1,0 +1,9 @@
+{
+  "modules_ran": [
+    "1-OCR",
+    "2-semantic",
+    "3-personality"
+  ],
+  "ocr_samples": 100,
+  "personality_samples": 2000
+}
