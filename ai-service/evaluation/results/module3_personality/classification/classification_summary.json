@@ -1,0 +1,26 @@
+[
+  {
+    "model": "Zeina MLP (graphology)",
+    "accuracy_mean": 0.9784117193523516,
+    "roc_auc_mean": 0.9984373598295914,
+    "f1_mean": 0.9777978213491426
+  },
+  {
+    "model": "LightGBM (tuned)",
+    "accuracy_mean": 0.9861218195836546,
+    "roc_auc_mean": 0.9992378492554153,
+    "f1_mean": 0.9858041232418259
+  },
+  {
+    "model": "XGBoost (tuned)",
+    "accuracy_mean": 0.9856592135697765,
+    "roc_auc_mean": 0.999131826653824,
+    "f1_mean": 0.985313755620661
+  },
+  {
+    "model": "CatBoost (tuned)",
+    "accuracy_mean": 0.9935235158057054,
+    "roc_auc_mean": 0.9998371706533525,
+    "f1_mean": 0.993339273004352
+  }
+]

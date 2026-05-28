@@ -1,0 +1,23 @@
+{
+  "regression_plots": [
+    "mean_trait_pearson_bar.png",
+    "pearson_bar.png",
+    "mae_bar.png",
+    "spearman_bar.png",
+    "r2_bar.png",
+    "models_comparison_regression.png",
+    "per_trait_pearson.png",
+    "classification/accuracy_mean_bar.png",
+    "classification/roc_auc_mean_bar.png",
+    "classification/f1_mean_bar.png",
+    "classification/models_comparison_classification.png",
+    "models_comparison_all_metrics.png",
+    "radar_per_trait_pearson.png"
+  ],
+  "classification_plots": [
+    "classification/accuracy_mean_bar.png",
+    "classification/roc_auc_mean_bar.png",
+    "classification/f1_mean_bar.png",
+    "classification/models_comparison_classification.png"
+  ]
+}

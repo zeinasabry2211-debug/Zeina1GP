@@ -1,0 +1,7 @@
+{
+  "split": "train",
+  "n_rows": 6482,
+  "n_features": 16,
+  "dataset": "Teklia/IAM-line",
+  "max_samples": null
+}

@@ -1,0 +1,38 @@
+{
+  "lightgbm": {
+    "subsample": 1.0,
+    "reg_lambda": 0.1,
+    "num_leaves": 31,
+    "n_estimators": 800,
+    "min_child_samples": 5,
+    "learning_rate": 0.05,
+    "colsample_bytree": 0.85
+  },
+  "xgboost": {
+    "subsample": 0.7,
+    "reg_lambda": 0.1,
+    "n_estimators": 600,
+    "min_child_weight": 5,
+    "max_depth": 6,
+    "learning_rate": 0.05,
+    "colsample_bytree": 1.0
+  },
+  "catboost": {
+    "subsample": 0.95,
+    "learning_rate": 0.03,
+    "l2_leaf_reg": 1.0,
+    "iterations": 1200,
+    "depth": 6
+  },
+  "mlp": {
+    "lr": 0.0005,
+    "weight_decay": 0.001,
+    "batch_size": 48,
+    "dropout1": 0.15,
+    "dropout2": 0.1
+  },
+  "tuned": true,
+  "seed": 42,
+  "tune_n_iter": 18,
+  "tune_cv": 3
+}

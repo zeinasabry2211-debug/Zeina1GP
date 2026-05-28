@@ -6,7 +6,17 @@ import re
 
 import numpy as np
 from scipy.stats import pearsonr, spearmanr
-from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score
+from sklearn.metrics import (
+    accuracy_score,
+    confusion_matrix,
+    f1_score,
+    mean_absolute_error,
+    mean_squared_error,
+    precision_score,
+    r2_score,
+    recall_score,
+    roc_auc_score,
+)
 
 
 def normalize_text(s: str) -> str:
@@ -74,3 +84,52 @@ def per_trait_pearson(y_true: np.ndarray, y_pred: np.ndarray, names: list[str]) 
         p, _ = pearsonr(y_true[:, i], y_pred[:, i])
         out[name] = float(p)
     return out
+
+
+def trait_median_thresholds(y_train: np.ndarray) -> np.ndarray:
+    """Per-trait median on train split → high (1) vs low (0) on test."""
+    return np.median(y_train, axis=0)
+
+
+def binary_trait_classification_metrics(
+    y_true: np.ndarray,
+    y_pred_scores: np.ndarray,
+    thresholds: np.ndarray,
+    trait_names: list[str],
+) -> tuple[list[dict], list[np.ndarray]]:
+    """
+    Binarize continuous traits at train medians; score predictions with continuous values for ROC.
+    Returns per-trait metric dicts and confusion matrices (2x2).
+    """
+    y_true = np.asarray(y_true, dtype=float)
+    y_pred_scores = np.asarray(y_pred_scores, dtype=float)
+    rows: list[dict] = []
+    matrices: list[np.ndarray] = []
+
+    for i, name in enumerate(trait_names):
+        yt = (y_true[:, i] >= thresholds[i]).astype(int)
+        yp_bin = (y_pred_scores[:, i] >= thresholds[i]).astype(int)
+        scores = y_pred_scores[:, i]
+        cm = confusion_matrix(yt, yp_bin, labels=[0, 1])
+
+        row: dict = {
+            "trait": name,
+            "accuracy": float(accuracy_score(yt, yp_bin)),
+            "precision": float(precision_score(yt, yp_bin, zero_division=0)),
+            "recall": float(recall_score(yt, yp_bin, zero_division=0)),
+            "f1": float(f1_score(yt, yp_bin, zero_division=0)),
+            "n_high": int(yt.sum()),
+            "n_low": int(len(yt) - yt.sum()),
+        }
+        if len(np.unique(yt)) < 2:
+            row["roc_auc"] = float("nan")
+        else:
+            try:
+                row["roc_auc"] = float(roc_auc_score(yt, scores))
+            except ValueError:
+                row["roc_auc"] = float("nan")
+
+        rows.append(row)
+        matrices.append(cm)
+
+    return rows, matrices

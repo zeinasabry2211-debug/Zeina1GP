@@ -1,16 +1,21 @@
 model,trait,pearson
-Zeina MLP (graphology),Variation,0.9689468145370483
-Zeina MLP (graphology),Structure,0.980850100517273
-Zeina MLP (graphology),Energy,0.9936352372169495
-Zeina MLP (graphology),Harmony,0.9916744828224182
-Zeina MLP (graphology),Tension,0.9848752021789551
-Uncalibrated formula,Variation,
-Uncalibrated formula,Structure,
-Uncalibrated formula,Energy,0.9617917537689209
-Uncalibrated formula,Harmony,
-Uncalibrated formula,Tension,
-Linear regression,Variation,0.8460399508476257
-Linear regression,Structure,0.9578093886375427
-Linear regression,Energy,0.9909912943840027
-Linear regression,Harmony,0.9854854345321655
-Linear regression,Tension,0.949916422367096
+Zeina MLP (graphology),Variation,0.9939950042654485
+Zeina MLP (graphology),Structure,0.9951854962022824
+Zeina MLP (graphology),Energy,0.9967438284504847
+Zeina MLP (graphology),Harmony,0.9958267589432477
+Zeina MLP (graphology),Tension,0.9956926358700793
+LightGBM (tuned),Variation,0.9971235919402359
+LightGBM (tuned),Structure,0.9972374573946996
+LightGBM (tuned),Energy,0.9992171182108647
+LightGBM (tuned),Harmony,0.99872037532635
+LightGBM (tuned),Tension,0.9981166356037056
+XGBoost (tuned),Variation,0.9970332611312186
+XGBoost (tuned),Structure,0.9974704006526569
+XGBoost (tuned),Energy,0.9993558863371709
+XGBoost (tuned),Harmony,0.9985326106196746
+XGBoost (tuned),Tension,0.9984607876120681
+CatBoost (tuned),Variation,0.9992362289329895
+CatBoost (tuned),Structure,0.9993709157722761
+CatBoost (tuned),Energy,0.9998452376706067
+CatBoost (tuned),Harmony,0.9997044174121916
+CatBoost (tuned),Tension,0.999536171986697

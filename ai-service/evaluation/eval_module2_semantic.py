@@ -22,7 +22,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
 from evaluation.metrics import regression_metrics  # noqa: E402
-from evaluation.plots import bar_compare, scatter_pred_true  # noqa: E402
+from evaluation.plots import bar_compare, models_comparison_grouped, scatter_pred_true  # noqa: E402
 from grade_semantic import _find_sts_bert_dir  # noqa: E402
 from sentence_transformers import SentenceTransformer, util  # noqa: E402
 
@@ -114,6 +114,15 @@ def evaluate() -> dict:
             RESULTS_DIR / f"{metric}_bar.png",
             metric.upper(),
         )
+
+    models_comparison_grouped(
+        df,
+        ["pearson", "spearman", "mae"],
+        "Module 2 — Model comparison (STS-B validation)",
+        RESULTS_DIR / "models_comparison_grouped.png",
+        ylabels={"pearson": "Pearson r", "spearman": "Spearman ρ", "mae": "MAE"},
+        higher_is_better={"pearson": True, "spearman": True, "mae": False},
+    )
 
     print(df[["model", "pearson", "spearman", "mae", "rmse", "n"]].to_string(index=False))
     return {"summary": summary, "results_dir": str(RESULTS_DIR)}
